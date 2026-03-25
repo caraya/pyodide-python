@@ -7,5 +7,8 @@ export default defineConfig({
   // Avoid Vite pre-bundling server-side Pyodide packages
   optimizeDeps: {
     exclude: ['pyodide']
-  }
+  },
+  build: {
+    outDir: 'docs', // Change the output directory to 'docs'
+  },
 })
